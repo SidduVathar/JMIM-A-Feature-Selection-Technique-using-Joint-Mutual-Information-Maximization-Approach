@@ -1,0 +1,34 @@
+Index:
+FS_BreastCancer.ipynb	=  Feature Selection using BreastCancer Dataset
+FS_Sonar.ipynb 	 	=  Feature Selection using Sonar Dataset
+
+Datasets:
+BreastCancer.xlsx 	UCI Link: https://archive.ics.uci.edu/dataset/15/breast+cancer+wisconsin+original
+intsnaces:699
+features:10
+
+Sonar.xlsx      	UCI link: https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks
+intsnaces:208
+features:60
+
+
+**Recommende to run the FS_BreastCancer.ipynb as it has less number of features with more run speed and need less computing power.**
+
+Used Open Source in this project:
+1. https://medium.com/latinxinai/computing-mutual-information-matrix-with-python-6ced9169bcb1
+	:The above source is used to understand the implimentation of mathematical stats for the mutual information. Althought neither of the code is used in 	the project.
+
+
+
+
+
+The steps, implimented in this project.
+1. Data load
+2. Data Clean/qulaity check
+3. EWD/- classify the features/attributes of the dataset.
+4. Calculation of Mutual Information
+5. Calculation of Joint Mutual Information Maximisation Feture Selection.
+6. Calculation of Normalised Joint Mutual Information Maximisation(NJMlM) Feture Selection.
+7. Naive-Bayes classifiers Method
+8. 3-Nearest Neighbours Method
+9. Evaluation of JMIM v/s NJMIM of the selected features and accuracy from the model.
